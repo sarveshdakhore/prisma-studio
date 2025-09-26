@@ -1,0 +1,7 @@
+services:
+  prisma-studio:
+    build: .
+    ports:
+      - "5560:5555"
+    environment:
+      - DATABASE_URL=${DATABASE_URL}
